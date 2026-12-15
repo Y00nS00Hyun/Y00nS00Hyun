@@ -17,6 +17,7 @@
 | 2025 공학학술제 | 공과대학장상 | 특허 출원 |
 | 오픈소스SW·AI 딥러닝 해커톤 | 우수상 | Fake News Detection (MS-SE TextCNN) |
 | 2025학년도 생성형 AI(Generative AI) 모델 활용 경진대회 | 특별상 | 푸앙이 에코 챌린지 |
+| 2026 공학학술제 | 소프트웨어대학장상 | Wi-Fang! |
 
 ### Tech Stack
 - **Frontend**: React, TypeScript, Next.js, Vite
