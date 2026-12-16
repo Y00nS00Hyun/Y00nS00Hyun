@@ -9,9 +9,9 @@
 ## Projects
 | 프로젝트 | 내용 | 코드 |
 |---|---|:---:|
-| **Wi-Fang!** (2026) | 실내 Wi-Fi 공유기 배치 추천 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
-| **FREEZE!** (2025) | 청각장애인용 안전 알림 웨어러블 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
-| **Humming Bird** (2025) | 허밍 기반 AI 음악 생성 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
+| **Wi-Fang!**  | 실내 Wi-Fi 공유기 배치 추천 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
+| **FREEZE!**  | 청각장애인용 안전 알림 웨어러블 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
+| **Humming Bird** | 허밍 기반 AI 음악 생성 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
 
 ## Research
 | 소속 | 연구 주제 | 발표 |
@@ -34,10 +34,10 @@
 - [2024.04 – 2024.10] 코드잇 스프린트 프론트엔드 7기 수료
 
 ## Tech Stack
-- **Frontend:** React, TypeScript, Next.js, Vite, Flutter
-- **Backend:** FastAPI, PostgreSQL, Redis
-- **Infra:** AWS (EC2, ECR), Docker, GitLab CI, Linux
-- **AI:** LangChain, RAG, YOLOv8, YAMNet, Whisper
+- **Frontend:** React, TypeScript, Next.js, Flutter
+- **Backend:** FastAPI, PostgreSQL
+- **Infra:** AWS, Docker, GitLab CI
+- **AI:** LangChain, RAG
 
 ## Contact
 wise_amy@naver.com
