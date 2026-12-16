@@ -29,8 +29,8 @@
 
 ## Activities
 - [2026.01 – 2026.02] LG Aimers 7기 수료
-- [2025.03 – 2025.06] CECOM React 멘토 (멘티 10명, 주 1회)
-- [2024.09 – 2025.06] GDG on Campus CAU
+- [2025.03 – 2025.06] CAU 하드웨어 동아리 CECOM
+- [2024.09 – 2025.06] Google Developer Groups on Campus CAU
 - [2024.04 – 2024.10] 코드잇 스프린트 프론트엔드 7기 수료
 
 ## Tech Stack
