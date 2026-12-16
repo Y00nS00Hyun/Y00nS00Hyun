@@ -1,6 +1,6 @@
 
 ### 👽 Introduction
-- CAU Software Engineering, B.S. 
+- CAU Software Engineering
 
 ## Experience
 - [2026.09 – 2026.12] (주)클래스액트 인턴
@@ -29,7 +29,7 @@
 
 ## Activities
 - [2026.01 – 2026.02] LG Aimers 7기 수료
-- [2025.03 – 2025.06] CAU 하드웨어 동아리 CECOM
+- [2025.03 – 2025.06] CAU 하드웨어 동아리 CECOM React 멘토
 - [2024.09 – 2025.06] Google Developer Groups on Campus CAU
 - [2024.04 – 2024.10] 코드잇 스프린트 프론트엔드 7기 수료
 
