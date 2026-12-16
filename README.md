@@ -8,7 +8,7 @@
 
 ## Projects
 | 프로젝트 | 내용 | 코드 |
-|---|---|---|:---:|
+|---|---|:---:|
 | **Wi-Fang!** (2026) | 실내 Wi-Fi 공유기 배치 추천 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
 | **FREEZE!** (2025) | 청각장애인용 안전 알림 웨어러블 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
 | **Humming Bird** (2025) | 허밍 기반 AI 음악 생성 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
