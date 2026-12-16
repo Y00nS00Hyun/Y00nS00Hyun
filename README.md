@@ -3,11 +3,8 @@
 - CAU Software Engineering, B.S. 
 
 ## Experience
-- **[2026.09 – 2026.12] (주)클래스액트 인턴**
-  - 사내 문서 검색 시스템 개발: HWP/HWPX 본문·표 파서, FastAPI 기반 RAG 검색
-  - 보안 플랫폼 React 프론트엔드 개발, GitLab CI·SBOM 파이프라인 구축
-- **[2025.12 – 2026.06] Intelligent Networking Lab (INL) 학부연구생**
-  - LLM 기반 강화학습 보상 설계로 6G 핸드오버 제어 연구
+- [2026.09 – 2026.12] (주)클래스액트 인턴
+- [2025.12 – 2026.06] Intelligent Networking Lab (INL) 학부연구생
 
 ## Projects
 | 프로젝트 | 내용 | 역할 |
