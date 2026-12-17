@@ -33,14 +33,20 @@
 - [2024.09 – 2025.06] Google Developer Groups
 - [2024.04 – 2024.10] 코드잇 스프린트 프론트엔드 7기 수료
 
-## Tech Stack
-- **Frontend:** React, TypeScript, Next.js, Flutter
-- **Backend:** FastAPI, PostgreSQL
-- **Infra:** AWS, Docker, GitLab CI
-- **AI:** LangChain, RAG
+## 🛠️ Tech Stack
 
-## Contact
-wise_amy@naver.com
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Backend**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Infra**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+
+**AI**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-4B5563?style=flat-square)
+<br>
   
 <details>
 <summary>ℋ𝒶𝓅𝓅𝓎 ℳℴ𝓃𝓀ℯ𝓎 ℱ𝒶𝓂𝒾𝓁𝓎</summary>
