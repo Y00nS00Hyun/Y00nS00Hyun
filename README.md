@@ -1,9 +1,9 @@
 
 ### 👽 Introduction
-- CAU Software Engineering
+- Software Engineering
 
 ## Experience
-- [2026.09 – 2026.12] (주)클래스액트 인턴
+- [2026.09 – 2026.12] 현장실습인턴
 - [2025.12 – 2026.06] Intelligent Networking Lab (INL) 학부연구생
 
 ## Projects
@@ -21,16 +21,16 @@
 ## Awards
 | 연도 | 대회 | 수상 | 프로젝트 |
 |---|---|---|---|
-| 2026 | CAU 공학학술제 | 소프트웨어대학장상 | Wi-Fang! |
-| 2025 | CAU 공학학술제 | 공과대학장상 | FREEZE! (특허 출원) |
+| 2026 | 공학학술제 | 소프트웨어대학장상 | Wi-Fang! |
+| 2025 | 공학학술제 | 공과대학장상 | FREEZE! (특허 출원) |
 | 2025 | 다학제융합 IoT 가전분야 캡스톤 디자인 | 창의ICT공과대학장상 | FREEZE! |
 | 2025 | 오픈소스SW·AI 딥러닝 해커톤 | 우수상 | 가짜뉴스 탐지 (MS-SE TextCNN) |
 | 2025 | 생성형 AI 모델 활용 경진대회 | 특별상 | 푸앙이 에코 챌린지 |
 
 ## Activities
 - [2026.01 – 2026.02] LG Aimers 7기 수료
-- [2025.03 – 2025.06] CAU 하드웨어 동아리 CECOM React 멘토
-- [2024.09 – 2025.06] Google Developer Groups on Campus CAU
+- [2025.03 – 2025.06] 하드웨어 동아리 CECOM React 멘토
+- [2024.09 – 2025.06] Google Developer Groups
 - [2024.04 – 2024.10] 코드잇 스프린트 프론트엔드 7기 수료
 
 ## Tech Stack
