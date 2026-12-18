@@ -13,7 +13,7 @@
 ## 🚀 Projects
 | 프로젝트 | 내용 | 역할 | 코드 |
 |---|---|---|:---:|
-| **Wi-Fang!** | 실내 Wi-Fi 공유기 배치 추천 서비스 | 프론트엔드, 전파 예측 초기 구현 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
+| **Wi-Fang!** | 실내 Wi-Fi 공유기 배치 추천 서비스 | 프론트엔드, 전파 예측 구현 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
 | **FREEZE!** | 청각장애인용 안전 알림 웨어러블 | Flutter 앱 개발 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
 | **Humming Bird** | 허밍 기반 AI 음악 생성 서비스 | 프론트엔드 전담 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
 
