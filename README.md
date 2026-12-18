@@ -4,16 +4,18 @@
 
 ## 💼 Experience
 - [2026.09 – 2026.12] **현장실습 인턴**
+  - 사내 문서(HWP·HWPX) 검색 시스템 개발: 문서 파싱, RAG 기반 검색 (FastAPI)
+  - 공공기관 위협정보 공유 플랫폼 개발: React 프론트엔드, GitLab CI 파이프라인 구축, 성능·접근성 테스트
 - [2025.12 – 2026.06] **Intelligent Networking Lab (INL)** 학부연구생
   - LangChain 기반 LLM 보상 생성 기법을 이용한 6G 하이브리드 네트워크 핸드오버 제어 연구
   - 한국차세대컴퓨팅학회 춘계학술대회 포스터 발표 (2026.05)
 
 ## 🚀 Projects
-| 프로젝트 | 내용 | 코드 |
-|---|---|:---:|
-| **Wi-Fang!**  | 실내 Wi-Fi 공유기 배치 추천 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
-| **FREEZE!**  | 청각장애인용 안전 알림 웨어러블 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
-| **Humming Bird** | 허밍 기반 AI 음악 생성 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
+| 프로젝트 | 내용 | 역할 | 코드 |
+|---|---|---|:---:|
+| **Wi-Fang!** | 실내 Wi-Fi 공유기 배치 추천 서비스 | 프론트엔드, 전파 예측 초기 구현 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
+| **FREEZE!** | 청각장애인용 안전 알림 웨어러블 | Flutter 앱 개발 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
+| **Humming Bird** | 허밍 기반 AI 음악 생성 서비스 | 프론트엔드 전담 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
 
 ## 🏆 Awards
 | 연도 | 대회 | 수상 | 프로젝트 |
