@@ -5,6 +5,8 @@
 ## 💼 Experience
 - [2026.09 – 2026.12] 현장실습인턴
 - [2025.12 – 2026.06] Intelligent Networking Lab (INL) 학부연구생
+  - LangChain 기반 LLM 보상 생성 기법을 이용한 6G 하이브리드 네트워크 핸드오버 제어 연구
+  - 한국차세대컴퓨팅학회 춘계학술대회 포스터 발표 (2026.05)
 
 ## 🚀 Projects
 | 프로젝트 | 내용 | 코드 |
@@ -12,11 +14,6 @@
 | **Wi-Fang!**  | 실내 Wi-Fi 공유기 배치 추천 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/capstone2-08-05/wifi_web-platform) |
 | **FREEZE!**  | 청각장애인용 안전 알림 웨어러블 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Y00nS00Hyun/Freeze_App) |
 | **Humming Bird** | 허밍 기반 AI 음악 생성 서비스 |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CAU-Capstone1/Front-End) |
-
-## 🔬 Research
-| 소속 | 연구 주제 | 발표 |
-|---|---|---|
-| **INL 학부연구생** | LangChain 기반 LLM 보상 생성 기법을 이용한<br>6G 하이브리드 네트워크 핸드오버 제어 | 한국차세대컴퓨팅학회 춘계학술대회<br>포스터 발표 (2026.05) |
 
 ## 🏆 Awards
 | 연도 | 대회 | 수상 | 프로젝트 |
@@ -27,7 +24,7 @@
 | 2025 | 오픈소스SW·AI 딥러닝 해커톤 | 우수상 | 가짜뉴스 탐지 (MS-SE TextCNN) |
 | 2025 | 생성형 AI 모델 활용 경진대회 | 특별상 | 푸앙이 에코 챌린지 |
 
-## 🌱 Activities
+## 🐹 Activities
 - [2026.01 – 2026.02] LG Aimers 7기 수료
 - [2025.03 – 2025.06] 하드웨어 동아리 CECOM React 멘토
 - [2024.09 – 2025.06] Google Developer Groups
