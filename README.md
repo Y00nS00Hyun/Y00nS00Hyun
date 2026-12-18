@@ -3,8 +3,8 @@
 - Software Engineering
 
 ## 💼 Experience
-- [2026.09 – 2026.12] 현장실습인턴
-- [2025.12 – 2026.06] Intelligent Networking Lab (INL) 학부연구생
+- [2026.09 – 2026.12] **현장실습 인턴**
+- [2025.12 – 2026.06] **Intelligent Networking Lab (INL)** 학부연구생
   - LangChain 기반 LLM 보상 생성 기법을 이용한 6G 하이브리드 네트워크 핸드오버 제어 연구
   - 한국차세대컴퓨팅학회 춘계학술대회 포스터 발표 (2026.05)
 
@@ -25,9 +25,9 @@
 | 2025 | 생성형 AI 모델 활용 경진대회 | 특별상 | 푸앙이 에코 챌린지 |
 
 ## 🐹 Activities
-- [2026.01 – 2026.02] LG Aimers 7기 수료
+- [2026.01 – 2026.02] **LG Aimers 7기** 수료
 - [2025.03 – 2025.06] 하드웨어 동아리 CECOM React 멘토
-- [2024.09 – 2025.06] Google Developer Groups
+- [2024.09 – 2025.06] **Google Developer Groups**
 - [2024.04 – 2024.10] 코드잇 스프린트 프론트엔드 7기 수료
 
 ## 🛠️ Tech Stack
